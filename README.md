@@ -4,7 +4,7 @@ TypeBlocks saves a searchable, encrypted history of what you type on your Window
 
 ## See Intelligent Text in action
 
-[**Intelligent Text in 20 seconds**](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/intelligent-text-v0.4.2.mp4) · [**Full walkthrough in 88 seconds**](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/typeblocks-v0.4.2.mp4)
+**Download MP4** · [Intelligent Text (20s, 3.2 MB)](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/intelligent-text-v0.4.2.mp4) · [Full walkthrough (88s, 12.6 MB)](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/typeblocks-v0.4.2.mp4)
 
 In the demo, you move up a line and replace “pier” with “lighthouse.” Pure Text shows the words in typing order, so “lighthouse” appears at the end. Intelligent Text replays the cursor movement and selection to put the new word on the right line.
 
