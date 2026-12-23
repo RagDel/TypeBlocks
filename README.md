@@ -2,13 +2,13 @@
 
 TypeBlocks saves a searchable, encrypted history of what you type on your Windows PC. If a page reloads and you lose a draft, you can search for a word you remember and paste the text back. Recording must have been on when you typed it.
 
-## See Intelligent Text in action
+## Intelligent Text in v0.3.2
 
-**Download MP4** · [Intelligent Text (20s, 3.2 MB)](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/intelligent-text-v0.4.2.mp4) · [Full walkthrough (88s, 12.6 MB)](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/typeblocks-v0.4.2.mp4)
+**[The pier or the lighthouse?](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/typeblocks-v0.3.2.mp4)** · v0.3.2 trailer · 32 seconds · Silent MP4, 5 MB
 
-In the demo, you move up a line and replace “pier” with “lighthouse.” Pure Text shows the words in typing order, so “lighthouse” appears at the end. Intelligent Text replays the cursor movement and selection to put the new word on the right line.
+You change the meeting place in the first line of a message. Then the page reloads. **Pure Text** shows “lighthouse” at the end because you typed it last. **Intelligent Text** applies the edit and puts “lighthouse” where “pier” used to be.
 
-Both videos are silent, use sample text, and show **v0.4.2 in development**. The [current download (v0.3.2)](https://github.com/RagDel/TypeBlocks/releases/tag/v0.3.2) includes Intelligent Text. It does not yet include **Recover earlier text**, which adds a temporary copy of an overwritten draft to History.
+The animation uses sample text checked against the v0.3.2 text formatter. **This version can record passwords in other apps and keeps history until you delete it.** See [Privacy and limitations](#privacy-and-limitations).
 
 ## Core features
 
@@ -47,6 +47,15 @@ This preview is unsigned. .NET 8 support ends **November 10, 2026** ([Microsoft'
 - History has no automatic expiry. To remove a day, exit the app and delete its daily `.tmh` file from the History folder. To uninstall, disable sign-in startup, exit, and remove the executable and local data folder.
 
 Public source, downloads, and demos contain no personal recordings, vault files, passwords, settings, or private development history. Never attach your real history or recovery code to public issues.
+
+<details>
+<summary>Development videos · v0.4.2 (unreleased)</summary>
+
+These videos show **Recover earlier text**, a v0.4.2 feature unavailable in the public v0.3.2 preview.
+
+[Intelligent Text in v0.4.2 (20s, 3.2 MB)](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/intelligent-text-v0.4.2.mp4) · [v0.4.2 walkthrough (88s, 12.6 MB)](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/typeblocks-v0.4.2.mp4)
+
+</details>
 
 ## Build from source
 
