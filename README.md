@@ -1,11 +1,19 @@
 # TypeBlocks
 
-TypeBlocks records your typing and reconstructs readable text history, with encrypted local storage, password protection, and configurable recording controls.
+TypeBlocks saves a searchable, encrypted history of what you type on your Windows PC. If a page reloads and you lose a draft, you can search for a word you remember and paste the text back. Recording must have been on when you typed it.
+
+## See Intelligent Text in action
+
+[**Intelligent Text in 20 seconds**](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/intelligent-text-v0.4.2.mp4) · [**Full walkthrough in 88 seconds**](https://raw.githubusercontent.com/RagDel/TypeBlocks/main/docs/demos/typeblocks-v0.4.2.mp4)
+
+In the demo, you move up a line and replace “pier” with “lighthouse.” Pure Text shows the words in typing order, so “lighthouse” appears at the end. Intelligent Text replays the cursor movement and selection to put the new word on the right line.
+
+Both videos are silent, use sample text, and show **v0.4.2 in development**. The [current download (v0.3.2)](https://github.com/RagDel/TypeBlocks/releases/tag/v0.3.2) includes Intelligent Text. It does not yet include **Recover earlier text**, which adds a temporary copy of an overwritten draft to History.
 
 ## Core features
 
 - **Intelligent Text:** applies recorded corrections, cursor movement, selections, and undo/redo to reconstruct the text you wrote.
-- **Three ways to view your typing:** All keys shows the recorded key sequence; Pure Text hides key markers; Intelligent Text also applies edits. For example, typing `3`, Backspace, then `4pm` appears as `34pm` in Pure Text and `4pm` in Intelligent Text.
+- **Three ways to view your typing** let you inspect the recorded sequence in All keys, hide key markers in Pure Text, or reconstruct your draft in Intelligent Text.
 - **Find past text:** browse daily history with the newest blocks first, search with **Ctrl+F**, or filter and sort the event table.
 - **Control recording:** use a customizable global hotkey or the tray menu, with clear On/Off popups. Exclude apps and choose whether to start at Windows sign-in.
 - **Protect access:** set your own password, choose when history locks automatically, and optionally prepare a recovery code.
@@ -15,9 +23,9 @@ TypeBlocks records your typing and reconstructs readable text history, with encr
 
 Your typing is grouped into blocks by application and pauses. A new block starts when recorded typing switches to a different app or follows a gap of **at least five minutes**. The newest blocks appear first, keeping separate writing sessions easy to find.
 
-[Watch the 58-second demo](https://github.com/RagDel/TypeBlocks/releases/download/v0.3.2/TypeBlocks-demo-v0.3.2.mp4) · Edited walkthrough using synthetic data.
-
 ## Download and setup
+
+[Watch the 58-second demo for v0.3.2](https://github.com/RagDel/TypeBlocks/releases/download/v0.3.2/TypeBlocks-demo-v0.3.2.mp4) to see the version available below.
 
 1. Download **TypeBlocks-v0.3.2-win-x64.zip** from the [latest preview](https://github.com/RagDel/TypeBlocks/releases/tag/v0.3.2) and extract it to a permanent folder.
 2. Install the latest [.NET 8 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) if needed, then open **TypeBlocks.exe**. This is a portable app with no installer.
@@ -38,7 +46,7 @@ This preview is unsigned. .NET 8 support ends **November 10, 2026** ([Microsoft'
 - Recovery must be activated in advance. Anyone with the recovery code and vault files can regain access. Losing both your password and recovery code makes history unrecoverable.
 - History has no automatic expiry. To remove a day, exit the app and delete its daily `.tmh` file from the History folder. To uninstall, disable sign-in startup, exit, and remove the executable and local data folder.
 
-Public source, downloads, and the demo contain no personal recordings, vault files, passwords, settings, or private development history. Never attach your real history or recovery code to public issues.
+Public source, downloads, and demos contain no personal recordings, vault files, passwords, settings, or private development history. Never attach your real history or recovery code to public issues.
 
 ## Build from source
 

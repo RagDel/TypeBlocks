@@ -5,6 +5,11 @@
 !/LICENSE
 !/build.ps1
 !/test.ps1
+!/docs/
+/docs/**
+!/docs/demos/
+!/docs/demos/intelligent-text-v0.4.2.mp4
+!/docs/demos/typeblocks-v0.4.2.mp4
 !/src/
 !/tests/
 /src/**
